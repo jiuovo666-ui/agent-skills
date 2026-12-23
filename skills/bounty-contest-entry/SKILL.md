@@ -1,6 +1,6 @@
 ---
 name: bounty-contest-entry
-description: Enter a bounty, hackathon or contest correctly: check the official window and submission rules before building, validate, and stop for approval before submitting.
+description: "Enter a bounty, hackathon or contest correctly: check the official window and submission rules before building, validate, and stop for approval before submitting."
 ---
 
 # Bounty and Contest Entries
